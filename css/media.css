@@ -1,0 +1,144 @@
+@media(max-width: 1300px) {
+    .nav__content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding-top: 20px;
+    }
+.header__content-box{
+ justify-content: center;
+ flex-wrap: wrap;
+}
+ .content-link {
+        margin-bottom: 20px;
+    } 
+    .content-link{
+        margin: 20px auto;
+      }
+    /* .section-programmer{
+    display: flex;
+    justify-content: center;
+} */
+    /* .section__content-title{
+    padding-top: 20px;
+  }
+  */
+}
+@media(max-width: 1150px) {
+.section-programmer{
+  flex-wrap: wrap;
+    justify-content: center;
+
+}
+.section__content-img{
+    padding-bottom: 20px;
+}
+}
+@media(max-width: 992px) {
+      .content-link{
+margin-bottom: 20px;
+      }
+
+
+}
+
+@media(max-width: 886px){
+    .header__content-title{
+        font-size: 30px;
+    }
+    .content-link{
+      margin: 20px auto;
+    }
+    .section__content-important{
+       justify-content: center;
+    }
+    .important-left{
+        padding-bottom: 15px;
+    }
+}
+
+@media(max-width: 792px) {
+     .nav__content-list {
+        flex-direction: column;
+        /* flex-wrap: wrap; */
+        text-align: center;
+        justify-content: center;
+        row-gap: 15px;
+    }
+    .header__content-title{
+        font-size: 20px;
+        line-height: 30px;
+    }
+ .header__content-text{
+    font-size: 13px;
+ }
+.section__content-text {
+    font-size: 13px;
+}
+.section__content-title{
+    font-size: 25px;
+}
+}
+
+@media(max-width: 576px) {
+ .header__content-img{
+    width: 100%;
+ } 
+ .content-link{
+    padding:10px 25px;
+    font-size: 15px;
+}
+.section__content-img{
+    width: 100%;
+}
+.section__content-title{
+    font-size: 20px;
+}
+.section__content-text {
+    font-size: 10px;
+}
+.section__content-image{
+    margin: 0 auto;
+}
+.section-title{
+    font-size: 23px;
+}
+.important-link{
+    font-size: 14px;
+}
+.important-text{
+    font-size: 14px;
+}
+}
+
+@media(max-width: 460px) {
+    .content-link{
+        padding: 8px 20px;
+        font-size: 15px;
+    }
+    .section__content-title{
+        font-size: 15px;
+    }
+    .section-title{
+        font-size: 18px;
+    }
+    .content-link{
+        padding: 10px 25px;
+    }
+}
+
+@media(max-width: 420px) {
+    .nav__content-img{
+        padding-top: 15px;
+    }
+    .content-link{
+        padding: 8px 18px;
+        font-size: 13px;
+    }
+    .texta{
+        font-size: 14px;
+    }
+}
+
+@media(max-width: 320px) {}
